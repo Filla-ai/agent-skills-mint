@@ -1,0 +1,13 @@
+{
+  "name": "ai-arbeidslov",
+  "displayName": "AI-Arbeidslov – Lekmannsforklaring, Alias & Nåtidssjekk",
+  "version": "1.0.0",
+  "author": "Arne",
+  "description": "Fast arbeidsmåte for Antigravity og andre AI-arkitekturer: verifiser alltid nåtiden i stedet for å anta fra treningsvekter, forklar kode forståelig for en lekmann, og lagre et kort alias i katalog/GitHub og felles AI-minne.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Vis alle aliaser og lekmannsforklaringer i AI-katalogen",
+    "Koble alias-katalogen til en GitHub-nettside",
+    "Synkroniser AI-arbeidsloven og minnet til Hermes"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "smart-tolk": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 \"$HOME/.gemini/config/plugins/smart-tolk/scripts/smart_tolk.py\" --hook",
+        "timeout": 5
+      }
+    ]
+  }
+}

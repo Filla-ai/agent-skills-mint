@@ -1,0 +1,13 @@
+{
+  "name": "smart-tolk",
+  "displayName": "SmartTolk – Automatisk syntaks- og begrepstolk",
+  "version": "1.0.0",
+  "author": "Arne",
+  "description": "Forstår automatisk feil syntaks, case-sensitivitet, norske mappenavn (som skrivebord -> Desktop), kontakter og kommandoer med minimal ressursbruk og full læringsoversikt.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Vis oversikten over hva SmartTolk har rettet på til nå",
+    "Lagre en ny kontakt eller kommando i SmartTolk",
+    "Lagre en testfil på skrivebord"
+  ]
+}

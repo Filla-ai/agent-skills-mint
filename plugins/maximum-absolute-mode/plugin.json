@@ -1,0 +1,13 @@
+{
+  "name": "maximum-absolute-mode",
+  "displayName": "Maximum Absolute Mode v3.0 (Optimalisert for Arne)",
+  "version": "3.0.0",
+  "author": "Arne",
+  "description": "Direkte, ufiltrert og autonom arbeidsmodus uten moralpreken, duplikatfiler eller loggfil-spam – tilpasset AI-Arbeidslov og SmartTolk.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Vis status for Maximum Absolute Mode og aktive regler",
+    "Synkroniser Maximum Absolute Mode til WSL eller andre lokale AI-verktøy",
+    "Juster reglene i Maximum Absolute Mode"
+  ]
+}
